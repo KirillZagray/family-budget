@@ -170,7 +170,7 @@ function App() {
             <div style={styles.label}>Последние операции</div>
             {transactions.slice(0, 10).map(t => (
               <div key={t.id} style={styles.transaction}>
-                <div style={{ ...styles.transactionIcon, background: cat.color + '20' }}>
+                <div style={{ ...styles.transactionIcon, background: (t.category_color || '#6366f1') + '20' }}>
                   {t.category_icon}
                 </div>
                 <div style={styles.transactionInfo}>
