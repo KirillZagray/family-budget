@@ -1,0 +1,7 @@
+node_modules/
+web/node_modules/
+android/node_modules/
+web/build/
+.env
+database.json
+*.log
